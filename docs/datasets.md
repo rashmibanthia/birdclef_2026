@@ -22,8 +22,8 @@ locally only for inspection, smoke tests, and retraining support.
 |---|---|---|---|
 | Competition data | `birdclef-2026` | everything | public (comp) |
 | **Primary solution artifact bundle** (M1/M4/pretrains/teachers + PL + eca) | `rashmibanthia/birdclef-2026-solution-artifacts` | M1, M4, retraining support | public |
-| M2 weights (HGNetV2-B4) | `aman1391/exp94birdclef2026` | M2 | pending public |
-| M3 weights (EfficientNet-B0) | `aman1391/exp79seedbirdclef2026` | M3 | pending public |
+| M2 weights (HGNetV2-B4) | `aman1391/exp94birdclef2026` | M2 | public |
+| M3 weights (EfficientNet-B0) | `aman1391/exp79seedbirdclef2026` | M3 | public |
 | ProtoSSM core | `steubk/birdclef-2026-ssm-s42-train-less-epochs` (kernel) | M5 | public |
 | OpenVINO wheels | `rashmibanthia/openvino-wheels-bc26` | inference runtime | public |
 | Perch v2 no-DFT ONNX | `tuckerarrants/perch-v2-no-dft-onnx` | SED Perch-embedding targets | public (3rd-party) |
@@ -36,7 +36,7 @@ On top of the released pretrains + teachers above:
 | Training H5 (manual) | HF `aman1391/birdclef2026h7` | M2/M3 retraining (`input/birdclef2026.h5`) | public HF dataset |
 | exp187 pseudo-labels | artifacts → `pseudo_labels/` | M1 positive-only PL | ships with artifacts |
 | eca unlabeled list | artifacts → `eca/all_soundscapes_perch.csv` | SED distill (all members) | ships with artifacts |
-| ECA-NFNet-L0 teacher checkpoints | `aman1391/teachermodelsbc2026` | M2/M3 KD retraining | pending public |
+| ECA-NFNet-L0 teacher checkpoints | `aman1391/teachermodelsbc2026` | M2/M3 KD retraining | public |
 | EfficientNet-B0 warm-start | `aman1391/sed-b0-pretrain-old-data` kernel output | M3 retraining | public Kaggle kernel |
 
 ## `+ --full` — from-scratch backbone pretrain
