@@ -1,0 +1,30 @@
+{
+  "id": "rashmibanthia/bc26-ens952-exp179pl-less-epochs-exp185-f1",
+  "title": "BC26 ens952 exp179pl less epochs exp185 f1",
+  "code_file": "bc26-ens952-exp179pl-less-epochs-exp185-f1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "rashmibanthia/openvino-wheels-bc26",
+    "rashmibanthia/birdclef-2026-solution-artifacts",
+    "aman1391/exp79seedbirdclef2026",
+    "aman1391/exp94birdclef2026",
+    "rishikeshjani/perch-onnx-for-birdclef-2026"
+  ],
+  "kernel_sources": [
+    "steubk/birdclef-2026-ssm-s42-train-less-epochs"
+  ],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "model_sources": [
+    "google/bird-vocalization-classifier/TensorFlow2/perch_v2_cpu/1"
+  ],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:e5452ce6268c2e8345cfe5141f31ca7ff47032aca46a7ea532bbb87481281d0c",
+  "machine_shape": "None"
+}

@@ -1,0 +1,39 @@
+# BirdCLEF+ 2026 — training / reproduction stack (single GPU).
+#
+# Target: NVIDIA RTX 5090 (Blackwell, CUDA 12.8), Linux, Python 3.12.
+# Pinned to the versions we trained with. Full setup: docs/environment.md.
+#
+# torch / torchaudio / torchvision are installed SEPARATELY from the CUDA 12.8
+# wheel index (docs/environment.md, step 4) and are intentionally NOT listed
+# here: the +cu128 builds are not on PyPI, so `pip install -r requirements.txt`
+# would otherwise fail to resolve them. We trained with:
+#   torch==2.11.0+cu128  torchaudio==2.11.0+cu128  torchvision==0.26.0+cu128
+#
+# Inference runs on Kaggle (CPU: TensorFlow 2.20 + ONNX + OpenVINO) — that is the
+# submission notebook's own environment and is NOT needed to reproduce the
+# trained members. See docs/data_access.md.
+
+# backbones: RegNetY-032, HGNetV2-B4, ConvNeXtV2, SEResNeXt26t, EfficientNet-B0
+timm==1.0.26
+
+# audio I/O + features (needs system libsndfile1 + ffmpeg — see docs/environment.md)
+librosa==0.11.0
+soundfile==0.13.1
+
+# spectrogram/image ops, numerics, tables
+opencv-python-headless==4.13.0.92
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.1
+pyarrow==24.0.0          # parquet engine for pandas (pseudo-label + proto tables)
+scikit-learn==1.8.0
+h5py==3.16.0             # waveform cache (SED data path)
+
+# Perch v2 ONNX teacher — online embedding/logit distillation target
+onnxruntime-gpu==1.25.1
+
+# progress bars
+tqdm==4.67.3
+
+# dataset download CLI (used by download_data.sh; auth via ~/.kaggle/kaggle.json)
+kaggle==2.2.1

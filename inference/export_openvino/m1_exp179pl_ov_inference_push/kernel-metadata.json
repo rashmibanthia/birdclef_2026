@@ -1,0 +1,20 @@
+{
+  "id": "rashmibanthia/bc26-exp179pl-regnety032-exp187p-ov-inference",
+  "title": "bc26 exp179pl regnety032 exp187p ov inference",
+  "code_file": "exp179_pl_regnety032_exp187_pseudo_openvino_inference.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "rashmibanthia/openvino-wheels-bc26"
+  ],
+  "competition_sources": [
+    "birdclef-2026"
+  ],
+  "kernel_sources": [
+    "rashmibanthia/bc26-exp179pl-regnety032-exp187p-ov-artifacts"
+  ],
+  "model_sources": []
+}

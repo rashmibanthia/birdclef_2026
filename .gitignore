@@ -1,0 +1,50 @@
+# Solution staging area — CODE-ONLY. Never commit weights, audio, or secrets.
+# Weights/artifacts are published as Kaggle/HF datasets; see docs/data_access.md.
+
+# Model weights / checkpoints / exported artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.xml          # OpenVINO IR (paired with .bin) — export locally, do not vendor
+*.h5
+*.npz
+*.tflite
+*.pb
+saved_model/
+
+# Raw / cached audio (pull from Kaggle/HF, never vendor — GBs and license-restricted)
+*.mp3
+*.ogg
+*.wav
+*.flac
+*.m4a
+*.opus
+
+# Downloaded data roots (filled by download_data.sh — never commit; this is code-only).
+# The extension rules above catch the audio/weights; these catch the CSV/JSON/PKL/
+# parquet tables and logs that also land here.
+/input/
+/outputs/
+/team/exp_eca_push/eca_dataset/
+
+# Secrets / credentials
+apikeys.json
+kaggle.json
+*.env
+.env
+
+*.whl
+
+# Local virtualenvs (e.g. bcenv from docs/environment.md) — never commit
+bcenv/
+.venv/
+venv/
+
+# Python / notebook / OS cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
